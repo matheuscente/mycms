@@ -17,10 +17,10 @@ model User {
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
+  deletedAt DateTime?
 
   sessions      Session[]
 
-  @@index([username])
   @@map("users")
 }
 
